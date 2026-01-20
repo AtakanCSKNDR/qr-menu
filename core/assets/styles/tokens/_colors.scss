@@ -1,0 +1,41 @@
+// Color Tokens
+// Base colors
+$color-primary: #007bff;
+$color-secondary: #6c757d;
+$color-success: #28a745;
+$color-danger: #dc3545;
+$color-warning: #ffc107;
+$color-info: #17a2b8;
+
+// Neutral colors
+$color-white: #ffffff;
+$color-black: #000000;
+$color-gray-50: #f8f9fa;
+$color-gray-100: #e9ecef;
+$color-gray-200: #dee2e6;
+$color-gray-300: #ced4da;
+$color-gray-400: #adb5bd;
+$color-gray-500: #6c757d;
+$color-gray-600: #495057;
+$color-gray-700: #343a40;
+$color-gray-800: #212529;
+$color-gray-900: #1a1d20;
+
+// Semantic colors
+$color-text-primary: $color-gray-900;
+$color-text-secondary: $color-gray-600;
+$color-text-muted: $color-gray-500;
+$color-bg-primary: $color-white;
+$color-bg-secondary: $color-gray-50;
+$color-border: $color-gray-200;
+
+// Export for use in components
+:export {
+  colorPrimary: $color-primary;
+  colorSecondary: $color-secondary;
+  colorSuccess: $color-success;
+  colorDanger: $color-danger;
+  colorWarning: $color-warning;
+  colorInfo: $color-info;
+}
+

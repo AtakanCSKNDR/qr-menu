@@ -1,0 +1,8 @@
+module.exports = {
+  root: true,
+  extends: ['@nuxt/eslint'],
+  rules: {
+    'vue/multi-word-component-names': 'off',
+  },
+}
+

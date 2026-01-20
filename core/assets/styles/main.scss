@@ -1,0 +1,30 @@
+// Main Stylesheet
+@use 'tokens/index' as *;
+@use 'base/reset';
+@use 'base/typography';
+@use 'themes/light';
+@use 'themes/dark';
+
+// Global utilities
+.container {
+  width: 100%;
+  max-width: $container-max-width;
+  margin: 0 auto;
+  padding: 0 $container-padding-mobile;
+
+  @include respond-to(md) {
+    padding: 0 $container-padding-desktop;
+  }
+}
+
+// Page transitions
+.page-enter-active,
+.page-leave-active {
+  transition: opacity 0.3s ease;
+}
+
+.page-enter-from,
+.page-leave-to {
+  opacity: 0;
+}
+

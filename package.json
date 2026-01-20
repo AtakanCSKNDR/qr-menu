@@ -1,0 +1,39 @@
+{
+  "name": "qr-menu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "cross-env NODE_ENV=development dotenv -e .env.dev -- nuxt dev",
+    "prod": "cross-env NODE_ENV=production dotenv -e .env.prod -- nuxt dev",
+    "build:dev": "cross-env NODE_ENV=development dotenv -e .env.dev -- nuxt build",
+    "build:prod": "cross-env NODE_ENV=production dotenv -e .env.prod -- nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "@nuxtjs/i18n": "^8.0.0",
+    "@pinia/nuxt": "^0.5.1",
+    "axios": "^1.6.2",
+    "nuxt": "^3.9.0",
+    "pinia": "^2.1.7",
+    "vue": "^3.4.0",
+    "vue-router": "^4.2.5"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^0.2.0",
+    "@types/node": "^20.10.5",
+    "cross-env": "^7.0.3",
+    "dotenv-cli": "^7.4.2",
+    "eslint": "^8.56.0",
+    "prettier": "^3.1.1",
+    "sass": "^1.69.5",
+    "typescript": "^5.3.3"
+  }
+}
+

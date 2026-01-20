@@ -1,0 +1,11 @@
+// Light Theme
+[data-theme='light'] {
+  --color-primary: #{$color-primary};
+  --color-secondary: #{$color-secondary};
+  --color-text-primary: #{$color-text-primary};
+  --color-text-secondary: #{$color-text-secondary};
+  --color-bg-primary: #{$color-bg-primary};
+  --color-bg-secondary: #{$color-bg-secondary};
+  --color-border: #{$color-border};
+}
+
