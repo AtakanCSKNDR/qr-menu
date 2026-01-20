@@ -1,19 +1,134 @@
-// Main Stylesheet
-@use 'tokens/index' as *;
-@use 'base/reset';
-@use 'base/typography';
-@use 'themes/light';
-@use 'themes/dark';
+// Main Styles Entry Point
+@import './theme.scss';
+@import './grid.scss';
 
-// Global utilities
-.container {
-  width: 100%;
-  max-width: $container-max-width;
-  margin: 0 auto;
-  padding: 0 $container-padding-mobile;
+// Reset & Base
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: $font-family-sans;
+  font-size: $font-size-base;
+  line-height: $line-height-normal;
+  background-color: $color-bg-primary;
+  color: $color-text-primary;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+// Typography Base Styles
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: $font-family-sans;
+  font-weight: $font-weight-bold;
+  line-height: $line-height-tight;
+  color: $color-text-primary;
+}
+
+h1 {
+  font-size: $font-size-4xl;
+  
   @include respond-to(md) {
-    padding: 0 $container-padding-desktop;
+    font-size: $font-size-5xl;
+  }
+}
+
+h2 {
+  font-size: $font-size-3xl;
+  
+  @include respond-to(md) {
+    font-size: $font-size-4xl;
+  }
+}
+
+h3 {
+  font-size: $font-size-2xl;
+  
+  @include respond-to(md) {
+    font-size: $font-size-3xl;
+  }
+}
+
+h4 {
+  font-size: $font-size-xl;
+  
+  @include respond-to(md) {
+    font-size: $font-size-2xl;
+  }
+}
+
+h5 {
+  font-size: $font-size-lg;
+  
+  @include respond-to(md) {
+    font-size: $font-size-xl;
+  }
+}
+
+h6 {
+  font-size: $font-size-base;
+  
+  @include respond-to(md) {
+    font-size: $font-size-lg;
+  }
+}
+
+p {
+  margin-bottom: $spacing-4;
+  color: $color-text-secondary;
+}
+
+a {
+  color: $color-primary;
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: darken($color-primary, 10%);
   }
 }
 
@@ -26,5 +141,81 @@
 .page-enter-from,
 .page-leave-to {
   opacity: 0;
+}
+
+// Utility Classes
+.text-center {
+  text-align: center;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-right {
+  text-align: right;
+}
+
+// Gap utilities
+.gap-1 {
+  gap: $spacing-1;
+}
+
+.gap-2 {
+  gap: $spacing-2;
+}
+
+.gap-3 {
+  gap: $spacing-3;
+}
+
+.gap-4 {
+  gap: $spacing-4;
+}
+
+.gap-6 {
+  gap: $spacing-6;
+}
+
+.gap-8 {
+  gap: $spacing-8;
+}
+
+// Color utilities
+.text-slate-500 {
+  color: $slate-500;
+}
+
+.text-slate-600 {
+  color: $slate-600;
+}
+
+.text-slate-900 {
+  color: $slate-900;
+}
+
+.text-brand-600 {
+  color: $brand-600;
+}
+
+.text-white {
+  color: $white;
+}
+
+// Background utilities
+.bg-white {
+  background-color: $white;
+}
+
+.bg-slate-50 {
+  background-color: $slate-50;
+}
+
+.bg-slate-900 {
+  background-color: $slate-900;
+}
+
+.bg-brand-600 {
+  background-color: $brand-600;
 }
 

@@ -1,16 +1,16 @@
 <template>
   <div class="layout-default">
-    <OrganismsHeader />
+    <Navbar />
     <main class="layout-default__main">
       <slot />
     </main>
-    <OrganismsFooter />
+    <Footer />
   </div>
 </template>
 
 <script setup lang="ts">
-// Default layout with header and footer
-// Uses organisms for header and footer components
+import Navbar from '~/core/components/organisms/Navbar.vue'
+import Footer from '~/core/components/organisms/Footer.vue'
 </script>
 
 <style scoped lang="scss">

@@ -1,4 +1,9 @@
 // Typography Base Styles
+@use '../tokens/typography' as *;
+@use '../tokens/colors' as *;
+@use '../tokens/spacing' as *;
+@use '../tokens/breakpoints' as *;
+
 h1,
 h2,
 h3,

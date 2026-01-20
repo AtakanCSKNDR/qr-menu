@@ -1,0 +1,239 @@
+// PhoneMockup styles - theme.scss is imported globally
+
+.organisms-phone-mockup {
+  position: relative;
+  margin: 0 auto;
+  border: 14px solid $gray-800;
+  background-color: $gray-800;
+  border-radius: 40px;
+  height: 600px;
+  width: 300px;
+  box-shadow: 0 25px 50px -12px rgba($black, 0.25);
+
+  &__notch {
+    width: 148px;
+    height: 18px;
+    background-color: $gray-800;
+    border-radius: 0 0 16px 16px;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  &__side-left {
+    position: absolute;
+    background-color: $gray-800;
+    border-radius: 4px 0 0 4px;
+    width: 3px;
+
+    &--top {
+      height: 32px;
+      left: -17px;
+      top: 72px;
+    }
+
+    &--middle {
+      height: 46px;
+      left: -17px;
+      top: 124px;
+    }
+
+    &--bottom {
+      height: 46px;
+      left: -17px;
+      top: 178px;
+    }
+  }
+
+  &__side-right {
+    position: absolute;
+    height: 64px;
+    width: 3px;
+    background-color: $gray-800;
+    border-radius: 0 4px 4px 0;
+    right: -17px;
+    top: 142px;
+  }
+
+  &__screen {
+    border-radius: 32px;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    background-color: $white;
+    position: relative;
+  }
+
+  &__header {
+    background-color: $white;
+    padding-top: $spacing-8;
+    padding-bottom: $spacing-4;
+    padding-left: $spacing-4;
+    padding-right: $spacing-4;
+    box-shadow: 0 1px 3px rgba($black, 0.1);
+    z-index: 10;
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &__header-icon {
+    width: 20px;
+    height: 20px;
+    color: $gray-600;
+  }
+
+  &__header-title {
+    font-weight: $font-weight-bold;
+    color: $gray-900;
+  }
+
+  &__content {
+    padding: $spacing-4;
+    overflow-y: auto;
+    height: 100%;
+    padding-bottom: 80px;
+  }
+
+  &__promo {
+    background-color: $orange-100;
+    border-radius: $spacing-3;
+    padding: $spacing-4;
+    margin-bottom: $spacing-6;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__promo-content {
+    flex: 1;
+  }
+
+  &__promo-label {
+    font-size: $font-size-xs;
+    font-weight: $font-weight-bold;
+    color: $orange-600;
+    text-transform: uppercase;
+  }
+
+  &__promo-title {
+    font-weight: $font-weight-bold;
+    color: $gray-800;
+    margin: $spacing-1 0;
+  }
+
+  &__promo-price {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    margin-top: $spacing-1;
+  }
+
+  &__promo-image {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 1px 3px rgba($black, 0.1);
+  }
+
+  &__categories {
+    display: flex;
+    gap: $spacing-2;
+    overflow-x: auto;
+    padding-bottom: $spacing-4;
+    margin-bottom: $spacing-2;
+  }
+
+  &__category {
+    background-color: $gray-100;
+    color: $gray-600;
+    padding: 6px $spacing-4;
+    border-radius: 9999px;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-medium;
+    white-space: nowrap;
+
+    &--active {
+      background-color: $black;
+      color: $white;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-4;
+  }
+
+  &__list-item {
+    display: flex;
+    gap: $spacing-3;
+    align-items: flex-start;
+    border-bottom: 1px solid $gray-50;
+    padding-bottom: $spacing-4;
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  &__list-image {
+    width: 80px;
+    height: 80px;
+    border-radius: $spacing-1;
+    object-fit: cover;
+    background-color: $gray-100;
+    flex-shrink: 0;
+  }
+
+  &__list-content {
+    flex: 1;
+  }
+
+  &__list-title {
+    font-weight: $font-weight-bold;
+    color: $gray-900;
+    font-size: $font-size-sm;
+  }
+
+  &__list-description {
+    font-size: $font-size-xs;
+    color: $gray-500;
+    margin-top: $spacing-1;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  &__list-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: $spacing-2;
+  }
+
+  &__list-price {
+    font-weight: $font-weight-bold;
+    font-size: $font-size-sm;
+    color: $gray-900;
+  }
+
+  &__list-button {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: $gray-100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $gray-600;
+    font-size: $font-size-xs;
+    border: none;
+    cursor: pointer;
+  }
+}
+

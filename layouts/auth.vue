@@ -1,18 +1,18 @@
 <template>
   <div class="layout-auth">
-    <OrganismsHeader />
+    <Navbar />
     <main class="layout-auth__main">
       <div class="layout-auth__container">
         <slot />
       </div>
     </main>
-    <OrganismsFooter />
+    <Footer />
   </div>
 </template>
 
 <script setup lang="ts">
-// Auth layout for authentication pages
-// Provides centered container for auth forms
+import Navbar from '~/core/components/organisms/Navbar.vue'
+import Footer from '~/core/components/organisms/Footer.vue'
 </script>
 
 <style scoped lang="scss">
@@ -26,7 +26,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: $spacing-6;
+    padding: 1.5rem; // $spacing-6 equivalent
   }
 
   &__container {

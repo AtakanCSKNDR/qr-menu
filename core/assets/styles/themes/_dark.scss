@@ -1,4 +1,6 @@
 // Dark Theme
+@use '../tokens/colors' as *;
+
 [data-theme='dark'] {
   --color-primary: #{$color-primary};
   --color-secondary: #{$color-secondary};

@@ -1,4 +1,6 @@
 // Light Theme
+@use '../tokens/colors' as *;
+
 [data-theme='light'] {
   --color-primary: #{$color-primary};
   --color-secondary: #{$color-secondary};

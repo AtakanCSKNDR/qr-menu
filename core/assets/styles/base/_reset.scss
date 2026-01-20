@@ -1,4 +1,7 @@
 // CSS Reset
+@use '../tokens/typography' as *;
+@use '../tokens/colors' as *;
+
 *,
 *::before,
 *::after {

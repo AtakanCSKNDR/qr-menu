@@ -1,0 +1,45 @@
+// CtaBanner styles - theme.scss is imported globally
+
+.organisms-cta-banner {
+  background-color: $slate-900;
+  padding: $spacing-16 0;
+  text-align: center;
+  color: $white;
+
+  &__title {
+    font-size: $font-size-2xl;
+    font-weight: $font-weight-bold;
+    margin-bottom: $spacing-4;
+    color: $white;
+
+    @include respond-to(md) {
+      font-size: $font-size-3xl;
+    }
+  }
+
+  &__description {
+    color: $slate-300;
+    margin-bottom: $spacing-8;
+    max-width: 640px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  &__button {
+    background-color: $white;
+    color: $slate-900;
+    padding: $spacing-4 $spacing-8;
+    border-radius: 9999px;
+    font-weight: $font-weight-bold;
+    font-size: $font-size-sm;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    box-shadow: 0 10px 15px -3px rgba($white, 0.1);
+    display: inline-block;
+
+    &:hover {
+      background-color: $slate-100;
+    }
+  }
+}
+
