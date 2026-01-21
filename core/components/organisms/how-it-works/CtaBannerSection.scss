@@ -1,0 +1,43 @@
+// CtaBannerSection styles - theme.scss is imported globally
+
+.organisms-cta-banner-section {
+  margin-top: 5rem;
+  background: $brand-50;
+  border-radius: 1.5rem;
+  padding: 3rem;
+  text-align: center;
+
+  &__content {
+    max-width: 32rem;
+    margin: 0 auto;
+  }
+
+  &__title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: $slate-900;
+    margin-bottom: 1rem;
+  }
+
+  &__desc {
+    color: $slate-600;
+    margin-bottom: 2rem;
+  }
+
+  &__button {
+    display: inline-block;
+    background: $brand-600;
+    color: $white;
+    padding: 1rem 2rem;
+    border-radius: 9999px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 10px 15px rgba(37, 99, 235, 0.3);
+    transition: all 0.2s;
+
+    &:hover {
+      background: $brand-700;
+    }
+  }
+}
+

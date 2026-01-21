@@ -1,0 +1,266 @@
+// HeroSection styles - theme.scss is imported globally
+
+.organisms-hero-section {
+  padding: 8rem 0 3rem;
+  background: linear-gradient(to bottom, $white, $slate-50);
+  overflow: hidden;
+
+  @include respond-to(lg) {
+    padding: 12rem 0 8rem;
+  }
+
+  &__content {
+    max-width: 42rem;
+
+    @include respond-to(lg) {
+      max-width: 36rem;
+    }
+  }
+
+  &__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    background: $brand-50;
+    color: $brand-700;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border: 1px solid $brand-100;
+    margin-bottom: 1.5rem;
+  }
+
+  &__badge-dot {
+    position: relative;
+    display: inline-flex;
+    width: 0.5rem;
+    height: 0.5rem;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__badge-ping {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: $brand-400;
+    animation: ping 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+    opacity: 0.75;
+  }
+
+  &__badge-dot-inner {
+    position: relative;
+    display: inline-block;
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: $brand-500;
+  }
+
+  &__title {
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: $slate-900;
+    line-height: 1.15;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.025em;
+
+    @include respond-to(sm) {
+      font-size: 3rem;
+    }
+
+    @include respond-to(lg) {
+      font-size: 3.75rem;
+    }
+  }
+
+  &__description {
+    font-size: 1.125rem;
+    color: $slate-600;
+    margin-bottom: 2rem;
+    line-height: 1.75;
+    max-width: 32rem;
+
+    @include respond-to(lg) {
+      max-width: 36rem;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+
+    @include respond-to(sm) {
+      flex-direction: row;
+    }
+  }
+
+  &__cta-primary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background: $brand-600;
+    color: $white;
+    padding: 1rem 2rem;
+    border-radius: 9999px;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.2s;
+    box-shadow: 0 20px 25px -5px rgba(37, 99, 235, 0.2);
+    text-decoration: none;
+
+    &:hover {
+      background: $brand-700;
+    }
+  }
+
+  &__cta-icon {
+    width: 1rem;
+    height: 1rem;
+    transition: transform 0.2s;
+  }
+
+  &__cta-primary:hover &__cta-icon {
+    transform: translateX(0.25rem);
+  }
+
+  &__cta-secondary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: $white;
+    color: $slate-700;
+    border: 1px solid $slate-200;
+    padding: 1rem 2rem;
+    border-radius: 9999px;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.2s;
+    text-decoration: none;
+
+    &:hover {
+      background: $slate-50;
+    }
+  }
+
+  &__features {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-size: 0.875rem;
+    color: $slate-500;
+    font-weight: 500;
+
+    @include respond-to(sm) {
+      flex-direction: row;
+      gap: 2rem;
+    }
+  }
+
+  &__feature-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  &__feature-icon {
+    width: 1rem;
+    height: 1rem;
+    color: $green-500;
+  }
+
+  &__visual {
+    position: relative;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    @include respond-to(lg) {
+      height: 100%;
+    }
+  }
+
+  &__blob {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 500px;
+    height: 500px;
+    background: rgba(191, 219, 254, 0.5);
+    border-radius: 50%;
+    filter: blur(80px);
+    z-index: 0;
+  }
+
+  &__phone {
+    position: relative;
+    z-index: 10;
+    transform: scale(0.9);
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+
+    @include respond-to(sm) {
+      transform: scale(1);
+    }
+  }
+
+  &__qr-badge {
+    position: absolute;
+    right: -1rem;
+    bottom: 5rem;
+    background: $white;
+    padding: 1rem;
+    border-radius: 1rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    display: none;
+    animation: bounce 3s infinite;
+
+    @include respond-to(sm) {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  }
+
+  &__qr-icon {
+    width: 4rem;
+    height: 4rem;
+    color: $slate-900;
+  }
+
+  &__qr-arrow {
+    position: absolute;
+    bottom: -0.5rem;
+    right: 1.5rem;
+    width: 1rem;
+    height: 1rem;
+    background: $white;
+    transform: rotate(45deg);
+  }
+}
+
+@keyframes ping {
+  75%,
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+

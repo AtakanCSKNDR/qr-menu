@@ -1,0 +1,37 @@
+// FaqCtaSection styles - theme.scss is imported globally
+
+.organisms-faq-cta-section {
+  margin-top: 3rem;
+  text-align: center;
+  padding: 2rem;
+  background: $brand-50;
+  border-radius: 1rem;
+
+  &__content {
+    max-width: 32rem;
+    margin: 0 auto;
+  }
+
+  &__title {
+    font-weight: 700;
+    color: $slate-900;
+    margin-bottom: 0.5rem;
+  }
+
+  &__desc {
+    color: $slate-600;
+    font-size: 0.875rem;
+    margin-bottom: 1rem;
+  }
+
+  &__link {
+    color: $brand-600;
+    font-weight: 700;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+

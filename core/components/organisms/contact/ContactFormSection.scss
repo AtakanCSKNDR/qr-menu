@@ -1,0 +1,76 @@
+// ContactFormSection styles - theme.scss is imported globally
+
+.organisms-contact-form-section {
+  padding: 0 0 5rem;
+  background: $slate-50;
+  min-height: auto;
+
+  &__form-wrapper {
+    background: $white;
+    border-radius: 1rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    border: 1px solid $slate-200;
+    padding: 2rem;
+    max-width: 32rem;
+    margin: 0 auto;
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  &__label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: $slate-700;
+    margin-bottom: 0.5rem;
+  }
+
+  &__input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid $slate-300;
+    font-size: 1rem;
+    transition: all 0.2s;
+    outline: none;
+
+    &:focus {
+      border-color: $brand-500;
+      box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+    }
+  }
+
+  &__submit {
+    width: 100%;
+    background: $brand-600;
+    color: $white;
+    font-weight: 700;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 10px 15px rgba(37, 99, 235, 0.2);
+
+    &:hover {
+      background: $brand-700;
+    }
+  }
+
+  &__privacy {
+    font-size: 0.75rem;
+    text-align: center;
+    color: $slate-500;
+    margin-top: 1rem;
+  }
+
+  &__privacy-link {
+    color: $brand-600;
+    text-decoration: underline;
+  }
+}
+

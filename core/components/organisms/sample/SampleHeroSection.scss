@@ -1,0 +1,96 @@
+// SampleHeroSection styles - theme.scss is imported globally
+
+.organisms-sample-hero-section {
+
+  &__title {
+    font-size: 1.875rem;
+    font-weight: 800;
+    color: $slate-900;
+    margin-bottom: 1.5rem;
+
+    @include respond-to(md) {
+      font-size: 2.25rem;
+    }
+  }
+
+  &__desc {
+    font-size: 1.125rem;
+    color: $slate-600;
+    margin-bottom: 2rem;
+  }
+
+  &__features {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  &__feature {
+    display: flex;
+    gap: 1rem;
+  }
+
+  &__feature-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    svg {
+      width: 1.25rem;
+      height: 1.25rem;
+    }
+
+    &--orange {
+      background: $orange-100;
+      svg {
+        color: $orange-600;
+      }
+    }
+
+    &--blue {
+      background: $blue-100;
+      svg {
+        color: $blue-600;
+      }
+    }
+
+    &--green {
+      background: $green-100;
+      svg {
+        color: $green-600;
+      }
+    }
+  }
+
+  &__feature-title {
+    font-weight: 700;
+    color: $slate-900;
+    margin-bottom: 0.25rem;
+  }
+
+  &__feature-desc {
+    font-size: 0.875rem;
+    color: $slate-600;
+  }
+
+  &__cta {
+    display: inline-block;
+    background: $slate-900;
+    color: $white;
+    padding: 1rem 2rem;
+    border-radius: 9999px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s;
+
+    &:hover {
+      background: $slate-800;
+    }
+  }
+}
+

@@ -1,0 +1,17 @@
+// SampleVisualSection styles - theme.scss is imported globally
+
+.organisms-sample-visual-section {
+
+  &__phone-wrapper {
+    display: flex;
+    justify-content: center;
+    background: $slate-100;
+    border-radius: 3rem;
+    padding: 2rem;
+
+    @include respond-to(lg) {
+      padding: 3rem;
+    }
+  }
+}
+

@@ -1,0 +1,24 @@
+// ContactHeaderSection styles - theme.scss is imported globally
+
+.organisms-contact-header-section {
+  padding: 8rem 0 0;
+  background: $slate-50;
+
+  &__content {
+    max-width: 32rem;
+    margin: 0 auto 3rem;
+    text-align: center;
+  }
+
+  &__title {
+    font-size: 1.875rem;
+    font-weight: 700;
+    color: $slate-900;
+    margin-bottom: 1rem;
+  }
+
+  &__subtitle {
+    color: $slate-600;
+  }
+}
+
